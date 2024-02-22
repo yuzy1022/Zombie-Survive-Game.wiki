@@ -37,7 +37,10 @@ Esc를 누르면 게임이 된다.
 Back to game은 게임으로 다시 돌아가기, Restart는 게임 재시작, Exit은 게임 종료이다.
 
 # 총기
-![2023-12-28 11 27 35](https://github.com/yuzy1022/Zombie-Survive-Game/assets/112682861/de650d1e-899a-4d4b-8c6f-0468d60487d3)  
+![0222123711178786](https://github.com/yuzy1022/Zombie-Survive-Game/assets/112682861/9cbf8025-46ee-4c92-9eaf-d15f98daef4f)
+![022212385363657](https://github.com/yuzy1022/Zombie-Survive-Game/assets/112682861/3c47bbad-9036-4225-a4f0-944e397f9312)
+![0222123750650177](https://github.com/yuzy1022/Zombie-Survive-Game/assets/112682861/b2ccf521-8d14-4782-a327-7b4c95d70c9f)
+![0222123810587182](https://github.com/yuzy1022/Zombie-Survive-Game/assets/112682861/592e0fa8-8fee-459b-8e96-7ac13769736b)  
 Uzi : 기본적으로 가지고 있는 총기이다.  
 Ak-47 : 데미지와 연사 속도가 Uzi보다 높다.  
 Sniper Riple : 연사 속도는 느리지만 데미지가 강하다.  
